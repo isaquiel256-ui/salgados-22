@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabor & Salgados</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fff8f0;
+    color:#333;
+}
+
+header{
+    background:#d35400;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#e67e22;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero h2{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    background:#d35400;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:15px;
+}
+
+.produtos{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.produtos h2{
+    margin-bottom:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px 0;
+}
+
+.card p{
+    padding:0 15px 15px;
+}
+
+.contato{
+    background:#f4f4f4;
+    padding:50px 20px;
+    text-align:center;
+}
+
+footer{
+    background:#d35400;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🥟 Sabor & Salgados</h1>
+    <p>Os melhores salgados da cidade</p>
+</header>
+
+<nav>
+    <a href="#inicio">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section class="hero" id="inicio">
+    <h2>Salgados Fresquinhos Todos os Dias</h2>
+    <p>Coxinhas, empadas, quibes, bolinhas de queijo e muito mais.</p>
+    <a href="https://wa.me/5500000000000" class="btn">
+        Fazer Pedido
+    </a>
+</section>
+
+<section class="produtos" id="produtos">
+    <h2>Nosso Cardápio</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1604908176997-431c4a09f2ef" alt="Coxinha">
+            <h3>Coxinha</h3>
+            <p>Frango cremoso e massa crocante.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950" alt="Quibe">
+            <h3>Quibe</h3>
+            <p>Tradicional e saboroso.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1" alt="Bolinha de Queijo">
+            <h3>Bolinha de Queijo</h3>
+            <p>Queijo derretendo a cada mordida.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contato" id="contato">
+    <h2>Entre em Contato</h2>
+    <p>📞 (83) 99999-9999</p>
+    <p>📍 João Pessoa - PB</p>
+    <p>📧 contato@saboresalgados.com.br</p>
+</section>
+
+<footer>
+    <p>© 2026 Sabor & Salgados - Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
